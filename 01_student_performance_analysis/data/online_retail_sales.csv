@@ -1,0 +1,626 @@
+OrderID,CustomerName,Product,Category,Quantity,UnitPrice,OrderDate,Region,PaymentMethod
+1297,Ali Raza,Bluetooth Speaker,Electronics,,4156.13,04-16-2024,Rawalpindi,COD
+1440,Faisal Aziz,Study Desk,Furniture,1.0,20945.27,2024-08-16,,EasyPaisa
+1202,Ahmed Bilal,Smart Watch,Electronics,3.0,12645.53,11-24-2024,Rawalpindi,credit card
+1528,Usman Tariq,Yoga Mat,Lifestyle,4.0,1697.47,2024-07-06,Rawalpindi,Credit Card
+1388,Omar Farooq,Smart Watch,Electronics,-1.0,13184.96,03-23-2024,Faisalabad,Bank Transfer
+1227,Rabia Anwar,Gel Pens (Pack),Stationery,3.0,238.37,09-20-2024,KARACHI,Bank Transfer
+1026,,USB-C Hub,Accessories,5.0,2919.69,11/05/2024,lahore,EasyPaisa
+1478,Faisal Aziz,Office Chair,Furniture,,16353.51,23/06/2024,multan,JazzCash
+1209,Kashif Rehman,Gel Pens (Pack),Stationery,4.0,233.34,21/03/2024,KARACHI,Cash on Delivery
+1090,Amna Siddiqui,Wireless Mouse,Electronics,5.0,1513.93,05-12-2024,Karachi,Bank Transfer
+1124,Tariq Mehmood,Smart Watch,Electronics,2.0,11940.52,17/05/2024,lahore,credit card
+1106,Junaid Akhtar,Study Desk,Furniture,2.0,24085.12,2024-07-15,peshawar,JazzCash
+1476,Fatima Noor,Water Bottle,Lifestyle,3.0,968.42,29/07/2024,Rawalpindi,
+1390,Fatima Noor,Notebook Set,Stationery,1.0,343.86,10-12-2024,lahore,Cash on Delivery
+1404,Ayesha Malik,Mechanical Keyboard,Electronics,2.0,7599.18,2024-08-21,peshawar,JazzCash
+1157,Junaid Akhtar,Study Desk,Furniture,4.0,21305.68,2024-12-21,Islamabad ,Cash on Delivery
+1504,Tariq Mehmood,USB-C Hub,Accessories,2.0,2908.99,06-25-2024,KARACHI,Credit Card
+1431,Omar Farooq,Office Chair,Furniture,2.0,15358.55,09/04/2024,Karachi,
+1113,Junaid Akhtar,Power Bank,Electronics,5.0,3621.04,17/12/2024,Karachi,Cash on Delivery
+1281,Nida Iqbal,Power Bank,Electronics,3.0,4027.5,11/08/2024,Karachi,COD
+1022,Kashif Rehman,Gel Pens (Pack),Stationery,3.0,252.17,21/08/2024,multan,JazzCash
+1496,Sara Khan,Laptop Stand,Accessories,3.0,,01-17-2024,,EasyPaisa
+1435,,USB-C Hub,Accessories,5.0,2936.14,2024-07-15,Rawalpindi,JazzCash
+1068,Ayesha Malik,Mechanical Keyboard,Electronics,1.0,7310.28,26/08/2024,Faisalabad,credit card
+1341,Junaid Akhtar,Laptop Stand,Accessories,4.0,2389.34,2024-02-28,Islamabad ,
+1540,Fatima Noor,Study Desk,Furniture,,23325.82,12/11/2024,peshawar,Cash on Delivery
+1109,Kashif Rehman,Notebook Set,Stationery,3.0,322.62,11-26-2024,KARACHI,EasyPaisa
+1358,Sara Khan,Power Bank,Electronics,4.0,3989.24,2024-05-28,lahore,EasyPaisa
+1213,Bilal Ahmed,Power Bank,Electronics,5.0,3903.46,2024-01-01,Islamabad ,
+1538,Tariq Mehmood,Notebook Set,Stationery,3.0,353.09,04/04/2024,Rawalpindi,credit card
+1425,Sana Javed,Backpack,Lifestyle,5.0,3629.25,05-25-2024,Lahore ,EasyPaisa
+1063,Omar Farooq,Power Bank,Electronics,3.0,3519.38,07-08-2024,Lahore ,Cash on Delivery
+1009,Nida Iqbal,Backpack,Lifestyle,4.0,3454.84,09-24-2024,Faisalabad,
+1033,Rabia Anwar,Laptop Stand,Accessories,2.0,2436.91,2024-02-13,lahore,JazzCash
+1105,Ali Raza,Study Desk,Furniture,5.0,20549.41,2024-05-25,,EasyPaisa
+1178,Sara Khan,Wireless Mouse,Electronics,5.0,1546.28,28/08/2024,Lahore ,Credit Card
+1231,Sana Javed,Power Bank,Electronics,2.0,3908.18,18/08/2024,Lahore ,credit card
+1021,,Bluetooth Speaker,Electronics,3.0,4702.13,2024-04-07,Faisalabad,COD
+1411,Ayesha Malik,Water Bottle,Lifestyle,2.0,954.98,18/10/2024,Lahore ,EasyPaisa
+1485,Rabia Anwar,Water Bottle,Lifestyle,4.0,,30/07/2024,KARACHI,JazzCash
+1016,Bilal Ahmed,Gel Pens (Pack),Stationery,4.0,261.1,19/08/2024,KARACHI,EasyPaisa
+1102,Ayesha Malik,Power Bank,Electronics,5.0,3494.18,03-06-2024,Faisalabad,Bank Transfer
+1198,Zainab Hussain,Power Bank,Electronics,5.0,3875.96,02/12/2024,Karachi,Cash on Delivery
+1498,Fatima Noor,Bluetooth Speaker,Electronics,1.0,,03-11-2024,Islamabad ,credit card
+1326,Faisal Aziz,USB-C Hub,Accessories,5.0,3216.47,04/08/2024,Lahore ,Credit Card
+1412,Rabia Anwar,Study Desk,Furniture,3.0,21814.59,03-29-2024,Faisalabad,Cash on Delivery
+1245,Sana Javed,Mechanical Keyboard,Electronics,4.0,8655.58,17/06/2024,Lahore ,Bank Transfer
+1135,Kashif Rehman,Mechanical Keyboard,Electronics,5.0,7590.12,01-21-2024,peshawar,COD
+1196,Rabia Anwar,Water Bottle,Lifestyle,5.0,927.83,21/08/2024,peshawar,Credit Card
+1084,Amna Siddiqui,Desk Lamp,Furniture,2.0,1694.44,2024-04-13,,credit card
+1071,Zainab Hussain,Gel Pens (Pack),Stationery,3.0,227.35,14/07/2024,Rawalpindi,credit card
+1302,Hira Naveed,Yoga Mat,Lifestyle,5.0,1564.28,2024-04-02,peshawar,JazzCash
+1513,Sana Javed,Desk Lamp,Furniture,2.0,1651.04,2024-08-10,Karachi,Credit Card
+1095,Ahmed Bilal,Desk Lamp,Furniture,0.0,1794.33,14/04/2024,,Bank Transfer
+1269,Kashif Rehman,Office Chair,Furniture,5.0,13952.23,13/01/2024,KARACHI,EasyPaisa
+1274,Zainab Hussain,Notebook Set,Stationery,2.0,350.58,06-22-2024,,Credit Card
+1207,Bilal Ahmed,Bluetooth Speaker,Electronics,2.0,4580.62,15/07/2024,Rawalpindi,credit card
+1161,Ahmed Bilal,Desk Lamp,Furniture,4.0,,2024-04-13,multan,Credit Card
+1452,Omar Farooq,Water Bottle,Lifestyle,2.0,891.09,06-24-2024,KARACHI,Bank Transfer
+1121,Usman Tariq,Yoga Mat,Lifestyle,3.0,1599.16,2024-08-08,Islamabad ,COD
+1472,Ahmed Bilal,Laptop Stand,Accessories,4.0,2494.97,15/06/2024,multan,COD
+1044,Ali Raza,Yoga Mat,Lifestyle,5.0,1574.27,2024-07-31,Islamabad ,Cash on Delivery
+1015,Bilal Ahmed,Smart Watch,Electronics,5.0,10911.75,02-08-2024,Faisalabad,Credit Card
+1309,Nida Iqbal,Mechanical Keyboard,Electronics,3.0,8613.48,01-18-2024,,JazzCash
+1463,Usman Tariq,Gel Pens (Pack),Stationery,5.0,266.73,12-14-2024,KARACHI,EasyPaisa
+1008,Sana Javed,Bluetooth Speaker,Electronics,2.0,4949.38,18/08/2024,peshawar,Cash on Delivery
+1383,Mariam Yousaf,Mechanical Keyboard,Electronics,5.0,8794.61,2024-11-28,KARACHI,credit card
+1246,Hira Naveed,Desk Lamp,Furniture,5.0,1910.23,06/02/2024,lahore,COD
+1372,Hamza Sheikh,Office Chair,Furniture,5.0,16269.22,2024-12-14,multan,credit card
+1369,Sara Khan,Water Bottle,Lifestyle,5.0,928.67,2024-01-09,Lahore ,COD
+1537,Ali Raza,Study Desk,Furniture,,23231.25,2024-04-19,multan,JazzCash
+1422,Sana Javed,Wireless Mouse,Electronics,3.0,1558.04,05/01/2024,lahore,COD
+1316,Sara Khan,Yoga Mat,Lifestyle,1.0,1647.35,2024-12-12,multan,Bank Transfer
+1434,Faisal Aziz,Laptop Stand,Accessories,3.0,2477.04,11-22-2024,Rawalpindi,Bank Transfer
+1327,Omar Farooq,Power Bank,Electronics,4.0,3858.84,05-17-2024,Rawalpindi,COD
+1500,Hira Naveed,Gel Pens (Pack),Stationery,3.0,263.71,07-22-2024,Islamabad ,Cash on Delivery
+1416,Junaid Akhtar,Gel Pens (Pack),Stationery,2.0,225.19,14/02/2024,,
+1367,Sara Khan,Mechanical Keyboard,Electronics,4.0,8175.69,05/07/2024,Faisalabad,COD
+1216,Hamza Sheikh,Study Desk,Furniture,4.0,22788.22,07-26-2024,Islamabad ,
+1374,,Study Desk,Furniture,2.0,22372.67,2024-07-21,lahore,Credit Card
+1527,Usman Tariq,Mechanical Keyboard,Electronics,5.0,7488.09,2024-03-30,,COD
+1471,Sana Javed,Laptop Stand,Accessories,2.0,2291.91,11-02-2024,Rawalpindi,EasyPaisa
+1330,Usman Tariq,Desk Lamp,Furniture,5.0,1848.26,06-01-2024,peshawar,Credit Card
+1098,Omar Farooq,Yoga Mat,Lifestyle,5.0,1667.94,10-22-2024,KARACHI,
+1448,Kashif Rehman,Bluetooth Speaker,Electronics,1.0,4724.82,21/12/2024,Karachi,
+1480,Tariq Mehmood,Water Bottle,Lifestyle,,890.99,08/07/2024,Karachi,Cash on Delivery
+1346,Rabia Anwar,Water Bottle,Lifestyle,4.0,981.76,22/01/2024,,JazzCash
+1364,Faisal Aziz,Backpack,Lifestyle,3.0,3816.4,04-30-2024,Faisalabad,JazzCash
+1518,Kashif Rehman,Yoga Mat,Lifestyle,5.0,1578.22,2024-07-20,Islamabad ,credit card
+1459,Hira Naveed,Notebook Set,Stationery,,360.03,07-14-2024,peshawar,COD
+1206,,Yoga Mat,Lifestyle,4.0,1687.09,2024-05-28,Karachi,Cash on Delivery
+1110,Kashif Rehman,Office Chair,Furniture,4.0,15827.66,2024-10-06,Islamabad ,Credit Card
+1403,Sara Khan,Laptop Stand,Accessories,4.0,2447.5,16/01/2024,Rawalpindi,Bank Transfer
+1157,Faisal Aziz,USB-C Hub,Accessories,3.0,3415.98,10-23-2024,Karachi,Bank Transfer
+1397,,Bluetooth Speaker,Electronics,1.0,4904.65,2024-04-12,,Bank Transfer
+1300,Sana Javed,Gel Pens (Pack),Stationery,1.0,269.17,05/12/2024,peshawar,credit card
+1493,Amna Siddiqui,Smart Watch,Electronics,5.0,11797.18,04/09/2024,multan,
+1142,Kashif Rehman,Yoga Mat,Lifestyle,2.0,1467.59,07/06/2024,Karachi,COD
+1349,Hira Naveed,Study Desk,Furniture,2.0,22439.63,29/06/2024,Lahore ,credit card
+1377,Sana Javed,Bluetooth Speaker,Electronics,,4509.61,09-22-2024,,JazzCash
+1175,Hira Naveed,Notebook Set,Stationery,4.0,315.19,2024-12-09,KARACHI,
+1128,Usman Tariq,Notebook Set,Stationery,0.0,366.15,2024-02-22,peshawar,credit card
+1470,Mariam Yousaf,Bluetooth Speaker,Electronics,2.0,4915.07,03-13-2024,Faisalabad,Cash on Delivery
+1087,Ahmed Bilal,USB-C Hub,Accessories,5.0,2883.92,17/12/2024,peshawar,COD
+1249,Omar Farooq,Smart Watch,Electronics,1.0,12135.27,09/10/2024,Faisalabad,
+1111,,Bluetooth Speaker,Electronics,5.0,4335.0,09-06-2024,lahore,Cash on Delivery
+1056,Mariam Yousaf,Laptop Stand,Accessories,2.0,2588.57,02-05-2024,,Credit Card
+1224,Usman Tariq,Notebook Set,Stationery,4.0,354.99,10-14-2024,Lahore ,JazzCash
+1087,Omar Farooq,Bluetooth Speaker,Electronics,2.0,4714.74,05-21-2024,,EasyPaisa
+1088,Ayesha Malik,Study Desk,Furniture,1.0,23422.32,08-29-2024,Rawalpindi,Cash on Delivery
+1213,Amna Siddiqui,Wireless Mouse,Electronics,5.0,1380.11,2024-08-13,Lahore ,
+1271,Ayesha Malik,Bluetooth Speaker,Electronics,3.0,4923.13,01-26-2024,multan,COD
+1461,Faisal Aziz,Power Bank,Electronics,4.0,3647.84,09/01/2024,peshawar,Cash on Delivery
+1388,Nida Iqbal,Bluetooth Speaker,Electronics,3.0,,03/08/2024,KARACHI,COD
+1284,Omar Farooq,Gel Pens (Pack),Stationery,5.0,258.09,07/05/2024,peshawar,COD
+1273,Faisal Aziz,Water Bottle,Lifestyle,5.0,921.65,02/03/2024,Islamabad ,Bank Transfer
+1139,Nida Iqbal,Power Bank,Electronics,,3594.41,03/09/2024,peshawar,Cash on Delivery
+1106,Hira Naveed,Laptop Stand,Accessories,5.0,2689.66,05/02/2024,Rawalpindi,credit card
+1357,Kashif Rehman,Bluetooth Speaker,Electronics,3.0,4745.29,2024-09-20,Lahore ,
+1162,Tariq Mehmood,Office Chair,Furniture,2.0,15919.62,11-10-2024,Islamabad ,Bank Transfer
+1505,,Laptop Stand,Accessories,4.0,2518.48,20/06/2024,Rawalpindi,Credit Card
+1466,Tariq Mehmood,Laptop Stand,Accessories,3.0,2691.2,20/08/2024,lahore,Cash on Delivery
+1108,Amna Siddiqui,Bluetooth Speaker,Electronics,4.0,4944.78,12-12-2024,multan,credit card
+1419,Sana Javed,Laptop Stand,Accessories,2.0,2325.51,04-21-2024,Karachi,credit card
+1423,Ayesha Malik,Notebook Set,Stationery,0.0,335.64,12/06/2024,KARACHI,Cash on Delivery
+1401,Ahmed Bilal,Gel Pens (Pack),Stationery,5.0,232.99,08/10/2024,lahore,Bank Transfer
+1052,Nida Iqbal,Power Bank,Electronics,4.0,3519.67,10-21-2024,multan,Cash on Delivery
+1007,Rabia Anwar,Wireless Mouse,Electronics,3.0,,2024-04-23,peshawar,Credit Card
+1265,Omar Farooq,USB-C Hub,Accessories,2.0,3159.6,23/11/2024,peshawar,Bank Transfer
+1409,Bilal Ahmed,Office Chair,Furniture,1.0,14163.82,2024-03-15,Faisalabad,COD
+1057,Sana Javed,Water Bottle,Lifestyle,5.0,936.27,06-09-2024,Lahore ,JazzCash
+1360,Hamza Sheikh,Mechanical Keyboard,Electronics,2.0,7846.33,03/01/2024,Islamabad ,COD
+1522,Faisal Aziz,Backpack,Lifestyle,2.0,3569.53,2024-01-04,Faisalabad,JazzCash
+1120,Sana Javed,Notebook Set,Stationery,5.0,337.1,06/09/2024,Faisalabad,Credit Card
+1101,Bilal Ahmed,Water Bottle,Lifestyle,0.0,986.28,2024-09-27,Karachi,EasyPaisa
+1164,Tariq Mehmood,Yoga Mat,Lifestyle,3.0,1584.77,2024-07-22,lahore,EasyPaisa
+1009,Nida Iqbal,Backpack,Lifestyle,4.0,3454.84,09-24-2024,Faisalabad,
+1205,Sana Javed,USB-C Hub,Accessories,2.0,3421.45,03/01/2024,Karachi,Bank Transfer
+1363,Hamza Sheikh,Water Bottle,Lifestyle,1.0,965.95,10-25-2024,,Cash on Delivery
+1148,Ayesha Malik,Water Bottle,Lifestyle,100.0,936.95,06-10-2024,lahore,EasyPaisa
+1468,Ahmed Bilal,USB-C Hub,Accessories,1.0,3343.68,07-24-2024,Lahore ,EasyPaisa
+1445,Amna Siddiqui,Smart Watch,Electronics,1.0,11716.01,01/06/2024,lahore,Bank Transfer
+1385,Tariq Mehmood,Power Bank,Electronics,4.0,3939.04,2024-08-29,lahore,Cash on Delivery
+1018,Sana Javed,Laptop Stand,Accessories,2.0,2486.76,25/04/2024,Islamabad ,
+1217,Bilal Ahmed,Bluetooth Speaker,Electronics,4.0,4792.1,04-07-2024,peshawar,Cash on Delivery
+1240,Tariq Mehmood,Power Bank,Electronics,4.0,3855.51,15/02/2024,Karachi,credit card
+1407,Tariq Mehmood,Notebook Set,Stationery,4.0,362.79,12-04-2024,Islamabad ,credit card
+1048,Bilal Ahmed,Bluetooth Speaker,Electronics,,4399.74,09-07-2024,,EasyPaisa
+1197,Faisal Aziz,Water Bottle,Lifestyle,82.0,920.72,12-03-2024,Faisalabad,
+1076,Ayesha Malik,Water Bottle,Lifestyle,4.0,907.3,07-15-2024,Islamabad ,Cash on Delivery
+1520,Fatima Noor,Yoga Mat,Lifestyle,3.0,1664.82,2024-08-06,Islamabad ,Bank Transfer
+1420,Usman Tariq,Backpack,Lifestyle,4.0,3192.67,10-29-2024,Islamabad ,COD
+1012,Kashif Rehman,Desk Lamp,Furniture,3.0,,05-27-2024,Faisalabad,
+1414,Rabia Anwar,Office Chair,Furniture,1.0,15433.72,12-25-2024,KARACHI,Bank Transfer
+1093,Tariq Mehmood,Desk Lamp,Furniture,2.0,1766.74,04/10/2024,Rawalpindi,Credit Card
+1031,Nida Iqbal,Office Chair,Furniture,3.0,13572.62,2024-06-05,peshawar,
+1505,Sara Khan,Wireless Mouse,Electronics,2.0,1575.84,2024-02-22,,EasyPaisa
+1186,,Desk Lamp,Furniture,5.0,1850.32,30/09/2024,peshawar,
+1509,Zainab Hussain,USB-C Hub,Accessories,5.0,2997.7,2024-08-05,Rawalpindi,credit card
+1129,Usman Tariq,Power Bank,Electronics,5.0,3908.98,03-21-2024,Karachi,
+1184,Ali Raza,Water Bottle,Lifestyle,5.0,939.78,12-03-2024,Rawalpindi,JazzCash
+1101,Kashif Rehman,Water Bottle,Lifestyle,4.0,898.98,2024-06-15,Karachi,JazzCash
+1037,Bilal Ahmed,Wireless Mouse,Electronics,5.0,1419.5,03-27-2024,lahore,credit card
+1482,Bilal Ahmed,Yoga Mat,Lifestyle,1.0,1756.25,2024-08-10,Islamabad ,EasyPaisa
+1006,Amna Siddiqui,Bluetooth Speaker,Electronics,4.0,4285.45,2024-06-09,Lahore ,JazzCash
+1391,Omar Farooq,Laptop Stand,Accessories,2.0,2523.52,17/02/2024,,
+1502,Amna Siddiqui,Wireless Mouse,Electronics,-1.0,1415.64,26/09/2024,lahore,credit card
+1003,Junaid Akhtar,Desk Lamp,Furniture,51.0,1770.76,07-30-2024,multan,COD
+1086,Fatima Noor,Study Desk,Furniture,4.0,22972.67,05-27-2024,Faisalabad,credit card
+1378,Junaid Akhtar,Power Bank,Electronics,1.0,3986.33,2024-05-26,,credit card
+1392,Rabia Anwar,Study Desk,Furniture,5.0,,12-16-2024,Islamabad ,
+1158,Sara Khan,Gel Pens (Pack),Stationery,1.0,250.34,03-10-2024,,Credit Card
+1361,Fatima Noor,USB-C Hub,Accessories,1.0,3446.7,2024-06-07,multan,EasyPaisa
+1345,Kashif Rehman,Yoga Mat,Lifestyle,3.0,1740.24,31/07/2024,lahore,EasyPaisa
+1119,Rabia Anwar,Water Bottle,Lifestyle,5.0,933.73,2024-07-02,Karachi,Bank Transfer
+1534,Usman Tariq,Office Chair,Furniture,69.0,14619.92,03-13-2024,Rawalpindi,COD
+1499,Junaid Akhtar,Gel Pens (Pack),Stationery,4.0,238.45,17/05/2024,Islamabad ,Cash on Delivery
+1153,Usman Tariq,Mechanical Keyboard,Electronics,5.0,8778.64,14/03/2024,Islamabad ,Cash on Delivery
+1059,Tariq Mehmood,Study Desk,Furniture,3.0,22835.57,01/09/2024,Islamabad ,Cash on Delivery
+1365,Hira Naveed,Mechanical Keyboard,Electronics,3.0,7314.26,25/03/2024,,EasyPaisa
+1312,Rabia Anwar,Wireless Mouse,Electronics,2.0,1481.69,04-13-2024,Lahore ,EasyPaisa
+1201,,USB-C Hub,Accessories,2.0,3385.01,07/02/2024,,
+1405,Rabia Anwar,Office Chair,Furniture,5.0,15196.65,2024-09-11,peshawar,Cash on Delivery
+1077,Zainab Hussain,USB-C Hub,Accessories,2.0,3192.96,02/09/2024,Lahore ,EasyPaisa
+1211,Ali Raza,USB-C Hub,Accessories,1.0,3134.7,05-26-2024,Lahore ,COD
+1169,Hira Naveed,Yoga Mat,Lifestyle,2.0,1657.71,2024-11-01,Lahore ,
+1079,Sana Javed,Water Bottle,Lifestyle,2.0,983.45,30/05/2024,Islamabad ,Bank Transfer
+1237,Bilal Ahmed,Wireless Mouse,Electronics,1.0,1385.35,04/01/2024,multan,credit card
+1222,,Backpack,Lifestyle,1.0,3768.17,08-18-2024,Rawalpindi,COD
+1437,Ali Raza,Desk Lamp,Furniture,2.0,1901.35,15/05/2024,,COD
+1122,Sara Khan,Smart Watch,Electronics,5.0,12949.39,08-22-2024,KARACHI,Cash on Delivery
+1219,Hamza Sheikh,Gel Pens (Pack),Stationery,3.0,258.62,26/10/2024,peshawar,Cash on Delivery
+1236,Hamza Sheikh,Notebook Set,Stationery,2.0,318.65,2024-12-07,KARACHI,JazzCash
+1141,Faisal Aziz,USB-C Hub,Accessories,3.0,2891.98,10-22-2024,peshawar,credit card
+1376,Fatima Noor,Water Bottle,Lifestyle,2.0,850.36,25/02/2024,Lahore ,credit card
+1483,Sana Javed,Water Bottle,Lifestyle,1.0,857.8,12-01-2024,,JazzCash
+1523,Hira Naveed,Bluetooth Speaker,Electronics,2.0,4823.47,06-17-2024,Rawalpindi,JazzCash
+1180,Hira Naveed,Office Chair,Furniture,4.0,14441.26,29/03/2024,Lahore ,credit card
+1183,Junaid Akhtar,Study Desk,Furniture,4.0,23076.7,27/12/2024,Rawalpindi,Bank Transfer
+1387,Fatima Noor,Yoga Mat,Lifestyle,4.0,1741.66,29/12/2024,Lahore ,EasyPaisa
+1103,Ali Raza,USB-C Hub,Accessories,1.0,3383.69,2024-01-01,Rawalpindi,
+1277,Ahmed Bilal,Office Chair,Furniture,3.0,14283.44,12-30-2024,Faisalabad,JazzCash
+1165,Zainab Hussain,Backpack,Lifestyle,3.0,3654.65,12-03-2024,Islamabad ,Cash on Delivery
+1488,Rabia Anwar,Backpack,Lifestyle,3.0,3589.66,18/03/2024,,
+1446,Tariq Mehmood,Bluetooth Speaker,Electronics,4.0,4268.89,2024-12-22,Faisalabad,Cash on Delivery
+1324,Omar Farooq,Study Desk,Furniture,5.0,21210.93,2024-12-21,Karachi,credit card
+1449,Sara Khan,Office Chair,Furniture,2.0,,04-13-2024,Faisalabad,EasyPaisa
+1203,Hira Naveed,Power Bank,Electronics,1.0,3855.27,07-20-2024,Lahore ,Cash on Delivery
+1406,Faisal Aziz,Gel Pens (Pack),Stationery,2.0,265.06,11/03/2024,lahore,
+1514,Zainab Hussain,Office Chair,Furniture,2.0,16389.24,12-28-2024,peshawar,
+1489,Sana Javed,Office Chair,Furniture,3.0,15560.46,2024-08-30,KARACHI,Cash on Delivery
+1462,Faisal Aziz,Desk Lamp,Furniture,5.0,1918.36,2024-09-15,,Bank Transfer
+1245,Hira Naveed,Laptop Stand,Accessories,4.0,2701.4,11-11-2024,Faisalabad,COD
+1348,Mariam Yousaf,Bluetooth Speaker,Electronics,5.0,4932.14,2024-06-25,Faisalabad,Credit Card
+1064,Zainab Hussain,Study Desk,Furniture,4.0,24175.96,11/04/2024,KARACHI,JazzCash
+1296,Kashif Rehman,Power Bank,Electronics,3.0,3522.69,12-23-2024,Islamabad ,
+1143,Sara Khan,Notebook Set,Stationery,1.0,361.23,12-05-2024,peshawar,Cash on Delivery
+1205,Sana Javed,USB-C Hub,Accessories,2.0,3421.45,03/01/2024,Karachi,Bank Transfer
+1191,Kashif Rehman,Wireless Mouse,Electronics,2.0,1533.18,2024-08-17,Lahore ,JazzCash
+1393,Mariam Yousaf,Yoga Mat,Lifestyle,2.0,1743.08,13/08/2024,Faisalabad,COD
+1244,Ayesha Malik,Notebook Set,Stationery,,333.44,05-17-2024,lahore,Bank Transfer
+1413,Kashif Rehman,Laptop Stand,Accessories,5.0,2733.87,04/09/2024,lahore,JazzCash
+1475,Hira Naveed,Laptop Stand,Accessories,4.0,2365.93,07-26-2024,Islamabad ,Bank Transfer
+1070,Hamza Sheikh,Backpack,Lifestyle,1.0,3596.26,07-05-2024,Islamabad ,Credit Card
+1200,Faisal Aziz,Mechanical Keyboard,Electronics,2.0,7578.78,2024-09-09,peshawar,credit card
+1443,Usman Tariq,Smart Watch,Electronics,5.0,11236.71,07/03/2024,Lahore ,Credit Card
+1254,Sana Javed,Smart Watch,Electronics,2.0,12155.63,21/03/2024,KARACHI,Cash on Delivery
+1049,Nida Iqbal,Gel Pens (Pack),Stationery,3.0,231.35,05-17-2024,KARACHI,Credit Card
+1429,Usman Tariq,Bluetooth Speaker,Electronics,3.0,4379.05,2024-03-14,,COD
+1126,Rabia Anwar,USB-C Hub,Accessories,4.0,3144.47,12/10/2024,Islamabad ,credit card
+1402,Mariam Yousaf,Gel Pens (Pack),Stationery,3.0,258.51,12-16-2024,KARACHI,COD
+1048,Bilal Ahmed,Bluetooth Speaker,Electronics,,4399.74,09-07-2024,,EasyPaisa
+1140,Ahmed Bilal,USB-C Hub,Accessories,5.0,3280.01,11-10-2024,KARACHI,Bank Transfer
+1263,Kashif Rehman,Desk Lamp,Furniture,3.0,1644.9,07-28-2024,Karachi,Bank Transfer
+1082,Amna Siddiqui,Wireless Mouse,Electronics,1.0,1479.84,26/10/2024,Lahore ,Bank Transfer
+1218,Bilal Ahmed,Power Bank,Electronics,5.0,3796.18,16/12/2024,Rawalpindi,
+1163,Fatima Noor,Power Bank,Electronics,2.0,3649.72,12-28-2024,Islamabad ,EasyPaisa
+1445,Amna Siddiqui,Smart Watch,Electronics,1.0,11716.01,01/06/2024,lahore,Bank Transfer
+1441,Ayesha Malik,Smart Watch,Electronics,1.0,12208.89,30/12/2024,KARACHI,EasyPaisa
+1074,Junaid Akhtar,Wireless Mouse,Electronics,1.0,1500.85,05-28-2024,Faisalabad,Cash on Delivery
+1248,Mariam Yousaf,Water Bottle,Lifestyle,4.0,938.7,02-08-2024,multan,Cash on Delivery
+1024,Ayesha Malik,Laptop Stand,Accessories,2.0,2581.01,12-24-2024,KARACHI,JazzCash
+1091,Junaid Akhtar,Backpack,Lifestyle,3.0,3609.24,05/12/2024,Islamabad ,Cash on Delivery
+1375,Fatima Noor,USB-C Hub,Accessories,3.0,3493.31,10-13-2024,KARACHI,JazzCash
+1245,Hira Naveed,Laptop Stand,Accessories,4.0,2701.4,11-11-2024,Faisalabad,COD
+1433,Rabia Anwar,Smart Watch,Electronics,3.0,,2024-12-21,Faisalabad,
+1030,Mariam Yousaf,USB-C Hub,Accessories,4.0,3318.31,2024-04-26,Faisalabad,
+1285,Hamza Sheikh,Smart Watch,Electronics,5.0,12171.87,2024-02-18,Karachi,credit card
+1114,Hira Naveed,Laptop Stand,Accessories,3.0,2621.57,03/10/2024,,Bank Transfer
+1321,Amna Siddiqui,Office Chair,Furniture,2.0,13674.04,19/08/2024,multan,Bank Transfer
+1132,,Smart Watch,Electronics,2.0,11056.25,2024-04-04,,EasyPaisa
+1254,Kashif Rehman,Notebook Set,Stationery,5.0,378.08,03-27-2024,KARACHI,EasyPaisa
+1437,Hira Naveed,USB-C Hub,Accessories,5.0,3011.62,11/06/2024,,EasyPaisa
+1060,Zainab Hussain,Backpack,Lifestyle,3.0,3672.74,2024-08-10,KARACHI,
+1204,Fatima Noor,Power Bank,Electronics,5.0,3901.75,19/11/2024,lahore,EasyPaisa
+1220,Junaid Akhtar,Gel Pens (Pack),Stationery,3.0,272.85,2024-09-23,Lahore ,Bank Transfer
+1147,Bilal Ahmed,Backpack,Lifestyle,5.0,3291.62,11/03/2024,Lahore ,Bank Transfer
+1132,Bilal Ahmed,Laptop Stand,Accessories,,2487.57,07/02/2024,Rawalpindi,JazzCash
+1365,Rabia Anwar,Power Bank,Electronics,-1.0,3455.07,09-23-2024,Faisalabad,Credit Card
+1501,Ayesha Malik,Bluetooth Speaker,Electronics,1.0,4372.42,05-01-2024,peshawar,Credit Card
+1069,Nida Iqbal,Yoga Mat,Lifestyle,3.0,1664.38,05-21-2024,lahore,JazzCash
+1287,Fatima Noor,Smart Watch,Electronics,-1.0,11260.64,26/09/2024,peshawar,EasyPaisa
+1072,Sara Khan,Laptop Stand,Accessories,5.0,2660.81,12/05/2024,Rawalpindi,
+1068,Ayesha Malik,Mechanical Keyboard,Electronics,1.0,7310.28,26/08/2024,Faisalabad,credit card
+1231,Sana Javed,Power Bank,Electronics,2.0,3908.18,18/08/2024,Lahore ,credit card
+1529,Usman Tariq,Water Bottle,Lifestyle,4.0,929.34,02-12-2024,Rawalpindi,Bank Transfer
+1181,Mariam Yousaf,Desk Lamp,Furniture,0.0,1856.15,2024-09-02,multan,EasyPaisa
+1112,Sana Javed,Notebook Set,Stationery,4.0,346.74,07-31-2024,KARACHI,credit card
+1461,Faisal Aziz,Power Bank,Electronics,4.0,3647.84,09/01/2024,peshawar,Cash on Delivery
+1364,Ayesha Malik,Office Chair,Furniture,2.0,15796.31,30/07/2024,Faisalabad,
+1292,Ayesha Malik,Desk Lamp,Furniture,1.0,1906.61,30/05/2024,peshawar,COD
+1515,Tariq Mehmood,Backpack,Lifestyle,2.0,3213.84,2024-02-18,multan,
+1258,Rabia Anwar,Smart Watch,Electronics,3.0,11564.47,07-20-2024,Faisalabad,credit card
+1380,Mariam Yousaf,USB-C Hub,Accessories,2.0,,26/07/2024,Lahore ,JazzCash
+1512,Kashif Rehman,Bluetooth Speaker,Electronics,3.0,4898.41,09-13-2024,Karachi,
+1460,Usman Tariq,Laptop Stand,Accessories,5.0,2378.12,2024-06-02,,COD
+1343,Zainab Hussain,Office Chair,Furniture,5.0,,2024-03-15,Lahore ,EasyPaisa
+1370,Usman Tariq,Desk Lamp,Furniture,2.0,1948.04,09-04-2024,Karachi,Bank Transfer
+1297,Ali Raza,Bluetooth Speaker,Electronics,4.0,4325.59,24/10/2024,Karachi,credit card
+1156,Amna Siddiqui,Bluetooth Speaker,Electronics,4.0,4304.03,06-27-2024,,Bank Transfer
+1354,Mariam Yousaf,Laptop Stand,Accessories,1.0,2724.35,07-19-2024,lahore,Bank Transfer
+1167,Usman Tariq,Backpack,Lifestyle,5.0,3266.44,04-02-2024,Rawalpindi,Credit Card
+1085,Bilal Ahmed,Bluetooth Speaker,Electronics,,4312.63,11/02/2024,KARACHI,EasyPaisa
+1080,Ahmed Bilal,Smart Watch,Electronics,-1.0,10957.64,05-20-2024,,credit card
+1379,Kashif Rehman,Smart Watch,Electronics,5.0,11860.15,06-25-2024,Faisalabad,COD
+1037,Bilal Ahmed,Wireless Mouse,Electronics,5.0,1419.5,03-27-2024,lahore,credit card
+1054,Sana Javed,Water Bottle,Lifestyle,2.0,867.82,10/02/2024,Faisalabad,EasyPaisa
+1267,Sana Javed,Yoga Mat,Lifestyle,5.0,1641.88,2024-06-20,peshawar,Cash on Delivery
+1497,Fatima Noor,Laptop Stand,Accessories,4.0,2613.93,2024-04-24,lahore,EasyPaisa
+1486,Bilal Ahmed,USB-C Hub,Accessories,1.0,2991.23,2024-09-20,Rawalpindi,Credit Card
+1234,Junaid Akhtar,Water Bottle,Lifestyle,3.0,947.36,30/03/2024,Lahore ,
+1472,Ahmed Bilal,Laptop Stand,Accessories,4.0,2494.97,15/06/2024,multan,COD
+1014,Tariq Mehmood,Power Bank,Electronics,4.0,3612.77,09/01/2024,KARACHI,credit card
+1331,Mariam Yousaf,Desk Lamp,Furniture,4.0,1685.05,2024-03-08,lahore,EasyPaisa
+1189,,Power Bank,Electronics,1.0,3708.24,09/10/2024,lahore,Credit Card
+1371,Rabia Anwar,Notebook Set,Stationery,2.0,322.97,2024-08-08,Faisalabad,
+1381,Usman Tariq,Wireless Mouse,Electronics,4.0,1391.64,27/12/2024,Karachi,Credit Card
+1357,Mariam Yousaf,Office Chair,Furniture,5.0,16268.35,08-26-2024,Islamabad ,Cash on Delivery
+1507,Omar Farooq,Office Chair,Furniture,50.0,14834.21,2024-05-18,Islamabad ,Cash on Delivery
+1255,Hira Naveed,Smart Watch,Electronics,4.0,11278.69,27/05/2024,Faisalabad,Credit Card
+1469,,Yoga Mat,Lifestyle,,1521.85,09-30-2024,lahore,Credit Card
+1060,Mariam Yousaf,Wireless Mouse,Electronics,5.0,1350.25,13/10/2024,KARACHI,EasyPaisa
+1152,Tariq Mehmood,Wireless Mouse,Electronics,-1.0,1561.4,10-30-2024,Karachi,credit card
+1524,Omar Farooq,Yoga Mat,Lifestyle,5.0,1609.79,09/04/2024,peshawar,Bank Transfer
+1168,Ayesha Malik,USB-C Hub,Accessories,0.0,3216.69,02/02/2024,Karachi,credit card
+1444,Hamza Sheikh,Yoga Mat,Lifestyle,4.0,1502.74,17/03/2024,lahore,Bank Transfer
+1058,Rabia Anwar,Mechanical Keyboard,Electronics,5.0,7772.67,28/07/2024,Islamabad ,Credit Card
+1094,Hira Naveed,Study Desk,Furniture,4.0,21976.75,14/06/2024,peshawar,Bank Transfer
+1292,Ali Raza,Mechanical Keyboard,Electronics,5.0,7709.0,14/07/2024,Rawalpindi,COD
+1298,Ayesha Malik,Study Desk,Furniture,5.0,20254.49,15/02/2024,Lahore ,Cash on Delivery
+1530,Fatima Noor,Notebook Set,Stationery,100.0,315.84,2024-04-23,multan,COD
+1051,Bilal Ahmed,Gel Pens (Pack),Stationery,2.0,239.78,2024-01-28,Karachi,COD
+1283,Rabia Anwar,Notebook Set,Stationery,1.0,382.88,2024-01-12,KARACHI,EasyPaisa
+1294,Omar Farooq,Water Bottle,Lifestyle,,941.89,08-22-2024,peshawar,Cash on Delivery
+1262,Faisal Aziz,Yoga Mat,Lifestyle,1.0,1580.66,04/06/2024,Karachi,Bank Transfer
+1239,Ahmed Bilal,Notebook Set,Stationery,1.0,333.38,07-23-2024,Rawalpindi,Bank Transfer
+1193,Amna Siddiqui,Laptop Stand,Accessories,-1.0,,22/04/2024,lahore,EasyPaisa
+1301,Hira Naveed,Office Chair,Furniture,3.0,14076.79,06/05/2024,Lahore ,EasyPaisa
+1290,Junaid Akhtar,Study Desk,Furniture,4.0,23279.17,07-03-2024,Lahore ,Cash on Delivery
+1009,Kashif Rehman,Desk Lamp,Furniture,1.0,1727.75,07/07/2024,KARACHI,COD
+1318,Usman Tariq,Power Bank,Electronics,4.0,,2024-02-04,peshawar,credit card
+1004,,Notebook Set,Stationery,1.0,373.05,2024-06-18,lahore,
+1230,Ayesha Malik,Power Bank,Electronics,3.0,3693.93,12/02/2024,Islamabad ,Credit Card
+1352,Sana Javed,Laptop Stand,Accessories,4.0,2425.62,2024-07-11,Karachi,JazzCash
+1185,Ali Raza,Notebook Set,Stationery,4.0,315.4,2024-09-09,multan,
+1216,Faisal Aziz,Bluetooth Speaker,Electronics,5.0,4676.5,10/03/2024,Rawalpindi,credit card
+1013,Ayesha Malik,Smart Watch,Electronics,1.0,12813.76,02-08-2024,lahore,Credit Card
+1252,Sara Khan,Study Desk,Furniture,5.0,23600.41,2024-01-29,Lahore ,EasyPaisa
+1235,Mariam Yousaf,Yoga Mat,Lifestyle,4.0,1651.43,2024-08-30,Lahore ,JazzCash
+1313,Kashif Rehman,Laptop Stand,Accessories,0.0,2355.83,16/06/2024,Rawalpindi,EasyPaisa
+1228,Faisal Aziz,Wireless Mouse,Electronics,,1449.91,08-30-2024,Karachi,Bank Transfer
+1190,Ahmed Bilal,Gel Pens (Pack),Stationery,4.0,235.93,20/10/2024,Islamabad ,JazzCash
+1291,Omar Farooq,Mechanical Keyboard,Electronics,4.0,7775.18,12-13-2024,peshawar,
+1421,Amna Siddiqui,Smart Watch,Electronics,1.0,,28/11/2024,KARACHI,EasyPaisa
+1038,,Mechanical Keyboard,Electronics,1.0,7478.1,2024-02-08,lahore,COD
+1433,Rabia Anwar,Smart Watch,Electronics,3.0,,2024-12-21,Faisalabad,
+1214,Amna Siddiqui,Mechanical Keyboard,Electronics,3.0,8654.39,2024-04-18,KARACHI,
+1264,Faisal Aziz,Laptop Stand,Accessories,4.0,2533.91,08-10-2024,Islamabad ,JazzCash
+1428,Amna Siddiqui,Office Chair,Furniture,4.0,16142.96,21/10/2024,Karachi,Bank Transfer
+1144,Mariam Yousaf,Backpack,Lifestyle,2.0,3176.05,2024-09-09,KARACHI,JazzCash
+1288,Amna Siddiqui,Wireless Mouse,Electronics,2.0,1374.7,2024-02-19,Lahore ,Credit Card
+1005,Zainab Hussain,Bluetooth Speaker,Electronics,2.0,4187.58,2024-12-01,Islamabad ,
+1395,Omar Farooq,Desk Lamp,Furniture,5.0,1791.26,09/12/2024,Lahore ,EasyPaisa
+1401,Sana Javed,USB-C Hub,Accessories,4.0,,2024-10-03,peshawar,JazzCash
+1495,Fatima Noor,Yoga Mat,Lifestyle,2.0,1710.45,11-14-2024,Lahore ,Credit Card
+1133,Ahmed Bilal,Study Desk,Furniture,-1.0,23371.78,2024-10-11,,credit card
+1394,Ayesha Malik,Office Chair,Furniture,1.0,14743.84,06-18-2024,KARACHI,
+1131,Rabia Anwar,Water Bottle,Lifestyle,,954.84,10-27-2024,Lahore ,JazzCash
+1075,Sana Javed,Power Bank,Electronics,77.0,3818.21,21/07/2024,peshawar,JazzCash
+1100,Fatima Noor,Yoga Mat,Lifestyle,3.0,1636.06,10-15-2024,Rawalpindi,credit card
+1531,Fatima Noor,Yoga Mat,Lifestyle,1.0,1705.56,05-29-2024,Lahore ,credit card
+1362,Ali Raza,Desk Lamp,Furniture,3.0,1911.14,02-02-2024,KARACHI,Bank Transfer
+1533,Zainab Hussain,Power Bank,Electronics,3.0,3968.06,2024-04-07,Karachi,
+1384,Bilal Ahmed,Study Desk,Furniture,5.0,21038.7,2024-05-01,lahore,COD
+1536,Omar Farooq,Smart Watch,Electronics,4.0,12103.27,2024-05-09,multan,EasyPaisa
+1427,,Gel Pens (Pack),Stationery,0.0,237.53,04-11-2024,,
+1286,Zainab Hussain,Study Desk,Furniture,1.0,,09-24-2024,Rawalpindi,Bank Transfer
+1331,Zainab Hussain,Laptop Stand,Accessories,1.0,2358.98,24/12/2024,peshawar,Bank Transfer
+1053,Sara Khan,Office Chair,Furniture,1.0,,04-16-2024,Karachi,Cash on Delivery
+1078,Fatima Noor,Gel Pens (Pack),Stationery,2.0,271.74,25/04/2024,Lahore ,EasyPaisa
+1492,Sana Javed,Power Bank,Electronics,5.0,3509.48,2024-02-28,Karachi,JazzCash
+1032,Usman Tariq,Mechanical Keyboard,Electronics,1.0,8161.6,07/11/2024,lahore,EasyPaisa
+1151,Sana Javed,Mechanical Keyboard,Electronics,2.0,7376.57,08-21-2024,Karachi,EasyPaisa
+1418,Sana Javed,USB-C Hub,Accessories,1.0,3458.35,08-25-2024,Karachi,Cash on Delivery
+1389,Nida Iqbal,Smart Watch,Electronics,2.0,12222.05,23/12/2024,,Credit Card
+1137,Faisal Aziz,Bluetooth Speaker,Electronics,5.0,4902.31,19/09/2024,Lahore ,EasyPaisa
+1355,Faisal Aziz,Desk Lamp,Furniture,4.0,1938.12,04-29-2024,Faisalabad,JazzCash
+1515,Tariq Mehmood,Backpack,Lifestyle,2.0,3213.84,2024-02-18,multan,
+1519,Amna Siddiqui,Bluetooth Speaker,Electronics,1.0,4780.03,2024-06-04,multan,Cash on Delivery
+1511,Faisal Aziz,Notebook Set,Stationery,1.0,366.18,27/11/2024,Islamabad ,Credit Card
+1134,Zainab Hussain,Notebook Set,Stationery,3.0,365.6,06/01/2024,peshawar,JazzCash
+1338,Zainab Hussain,Desk Lamp,Furniture,2.0,1706.16,13/06/2024,Rawalpindi,
+1458,Nida Iqbal,Smart Watch,Electronics,5.0,12559.36,09/07/2024,Islamabad ,Cash on Delivery
+1241,Faisal Aziz,Mechanical Keyboard,Electronics,4.0,7792.08,06-15-2024,,Cash on Delivery
+1324,Omar Farooq,Study Desk,Furniture,5.0,21210.93,2024-12-21,Karachi,credit card
+1096,Zainab Hussain,Bluetooth Speaker,Electronics,4.0,4881.72,2024-02-15,Rawalpindi,COD
+1192,Ali Raza,Backpack,Lifestyle,3.0,3443.0,07-17-2024,lahore,JazzCash
+1242,Sana Javed,Bluetooth Speaker,Electronics,2.0,4846.17,14/01/2024,lahore,COD
+1223,Amna Siddiqui,Desk Lamp,Furniture,1.0,1858.2,12-05-2024,Faisalabad,Bank Transfer
+1023,Junaid Akhtar,Yoga Mat,Lifestyle,5.0,1686.66,2024-05-07,Karachi,Cash on Delivery
+1257,Tariq Mehmood,Gel Pens (Pack),Stationery,2.0,227.29,28/05/2024,Lahore ,credit card
+1304,Sara Khan,Yoga Mat,Lifestyle,2.0,1505.67,2024-10-10,,JazzCash
+1272,Ali Raza,Gel Pens (Pack),Stationery,3.0,254.69,24/05/2024,KARACHI,
+1259,Rabia Anwar,Backpack,Lifestyle,5.0,3472.8,10/05/2024,Faisalabad,Credit Card
+1061,Amna Siddiqui,USB-C Hub,Accessories,3.0,3276.42,2024-07-02,Karachi,Bank Transfer
+1335,Ahmed Bilal,Wireless Mouse,Electronics,2.0,1568.17,27/09/2024,KARACHI,EasyPaisa
+1233,Faisal Aziz,Office Chair,Furniture,2.0,13861.1,22/09/2024,peshawar,Credit Card
+1187,Usman Tariq,Yoga Mat,Lifestyle,55.0,1652.3,2024-11-10,Lahore ,Credit Card
+1165,Zainab Hussain,Backpack,Lifestyle,3.0,3654.65,12-03-2024,Islamabad ,Cash on Delivery
+1166,Hamza Sheikh,Backpack,Lifestyle,1.0,3827.0,2024-12-15,Karachi,Bank Transfer
+1160,Hira Naveed,Study Desk,Furniture,5.0,22308.12,04-01-2024,Lahore ,COD
+1069,Sana Javed,Water Bottle,Lifestyle,3.0,989.1,2024-06-30,,
+1276,Fatima Noor,Study Desk,Furniture,3.0,,21/09/2024,Lahore ,
+1447,Sana Javed,Bluetooth Speaker,Electronics,2.0,4796.51,2024-06-03,Lahore ,EasyPaisa
+1436,,Backpack,Lifestyle,,3173.36,07-05-2024,Islamabad ,Cash on Delivery
+1523,Kashif Rehman,Study Desk,Furniture,5.0,23547.54,14/02/2024,Karachi,JazzCash
+1042,Kashif Rehman,Bluetooth Speaker,Electronics,4.0,4902.7,03-14-2024,Faisalabad,credit card
+1400,Kashif Rehman,Yoga Mat,Lifestyle,5.0,1735.73,10-16-2024,,credit card
+1064,Zainab Hussain,Study Desk,Furniture,4.0,24175.96,11/04/2024,KARACHI,JazzCash
+1107,Zainab Hussain,USB-C Hub,Accessories,2.0,3388.1,2024-08-22,KARACHI,
+1397,Omar Farooq,Water Bottle,Lifestyle,2.0,836.03,2024-12-30,Rawalpindi,EasyPaisa
+1482,Bilal Ahmed,Yoga Mat,Lifestyle,1.0,1756.25,2024-08-10,Islamabad ,EasyPaisa
+1050,Faisal Aziz,Backpack,Lifestyle,5.0,3348.19,07-28-2024,peshawar,Cash on Delivery
+1315,Ahmed Bilal,Backpack,Lifestyle,5.0,3745.23,2024-01-20,Rawalpindi,Bank Transfer
+1012,Faisal Aziz,Laptop Stand,Accessories,4.0,2511.81,2024-06-16,KARACHI,Bank Transfer
+1519,Ahmed Bilal,Laptop Stand,Accessories,1.0,2437.62,2024-09-30,,COD
+1453,Omar Farooq,Laptop Stand,Accessories,4.0,2648.65,2024-05-16,Rawalpindi,Cash on Delivery
+1308,Faisal Aziz,Desk Lamp,Furniture,1.0,1703.57,08/02/2024,,COD
+1538,Tariq Mehmood,Notebook Set,Stationery,3.0,353.09,04/04/2024,Rawalpindi,credit card
+1038,Ayesha Malik,Bluetooth Speaker,Electronics,1.0,4872.02,08-15-2024,lahore,
+1226,Junaid Akhtar,Smart Watch,Electronics,1.0,12702.97,29/03/2024,,Cash on Delivery
+1046,Nida Iqbal,Wireless Mouse,Electronics,2.0,1470.24,03-13-2024,lahore,Cash on Delivery
+1195,Fatima Noor,Gel Pens (Pack),Stationery,1.0,231.49,2024-01-17,KARACHI,
+1454,Faisal Aziz,Power Bank,Electronics,2.0,3776.59,01-05-2024,Karachi,
+1250,Ayesha Malik,USB-C Hub,Accessories,4.0,3068.89,2024-06-22,Karachi,Cash on Delivery
+1447,Mariam Yousaf,Power Bank,Electronics,4.0,3891.98,11-08-2024,KARACHI,JazzCash
+1303,Mariam Yousaf,USB-C Hub,Accessories,4.0,3350.63,11/06/2024,Faisalabad,JazzCash
+1130,Fatima Noor,Study Desk,Furniture,3.0,23160.97,2024-07-06,Rawalpindi,Credit Card
+1260,Tariq Mehmood,Wireless Mouse,Electronics,,1461.93,08/01/2024,Lahore ,JazzCash
+1262,Bilal Ahmed,Power Bank,Electronics,5.0,3434.84,21/10/2024,Karachi,Credit Card
+1027,Ahmed Bilal,Gel Pens (Pack),Stationery,3.0,260.59,12-24-2024,Islamabad ,credit card
+1299,Sara Khan,Laptop Stand,Accessories,5.0,2716.19,11-11-2024,Faisalabad,
+1216,Hamza Sheikh,Study Desk,Furniture,4.0,22788.22,07-26-2024,Islamabad ,
+1491,Rabia Anwar,Gel Pens (Pack),Stationery,,237.1,14/03/2024,Rawalpindi,Credit Card
+1351,Mariam Yousaf,Bluetooth Speaker,Electronics,5.0,4830.57,2024-03-28,Rawalpindi,Bank Transfer
+1456,Nida Iqbal,Backpack,Lifestyle,1.0,3331.17,2024-02-08,KARACHI,JazzCash
+1457,Ahmed Bilal,Desk Lamp,Furniture,3.0,1941.49,2024-02-11,Islamabad ,JazzCash
+1115,Zainab Hussain,Laptop Stand,Accessories,4.0,2293.9,07-14-2024,,JazzCash
+1356,,Mechanical Keyboard,Electronics,0.0,8347.77,02-21-2024,Islamabad ,Credit Card
+1179,Kashif Rehman,Bluetooth Speaker,Electronics,1.0,4349.0,13/11/2024,peshawar,
+1342,Mariam Yousaf,Laptop Stand,Accessories,2.0,2666.68,09-12-2024,peshawar,EasyPaisa
+1481,Rabia Anwar,Office Chair,Furniture,4.0,15504.64,25/09/2024,KARACHI,Credit Card
+1408,Amna Siddiqui,Mechanical Keyboard,Electronics,1.0,8637.89,2024-08-15,peshawar,credit card
+1347,Sana Javed,Smart Watch,Electronics,1.0,12552.36,27/06/2024,peshawar,
+1210,Kashif Rehman,Water Bottle,Lifestyle,5.0,973.23,2024-08-16,Karachi,
+1120,Sana Javed,Notebook Set,Stationery,5.0,337.1,06/09/2024,Faisalabad,Credit Card
+1517,Fatima Noor,Gel Pens (Pack),Stationery,2.0,248.17,2024-03-02,Islamabad ,EasyPaisa
+1174,Ayesha Malik,Bluetooth Speaker,Electronics,2.0,4784.66,2024-01-29,,COD
+1029,Tariq Mehmood,Smart Watch,Electronics,4.0,12882.53,06/09/2024,,Credit Card
+1238,Zainab Hussain,Gel Pens (Pack),Stationery,4.0,263.63,09-10-2024,Lahore ,Cash on Delivery
+1138,Junaid Akhtar,Water Bottle,Lifestyle,5.0,816.6,05-13-2024,Lahore ,
+1251,Rabia Anwar,Gel Pens (Pack),Stationery,-1.0,273.34,10-14-2024,lahore,Credit Card
+1177,Bilal Ahmed,Water Bottle,Lifestyle,3.0,894.31,11-02-2024,Islamabad ,Cash on Delivery
+1472,Hamza Sheikh,Yoga Mat,Lifestyle,3.0,1606.82,2024-11-16,Faisalabad,
+1268,Omar Farooq,Mechanical Keyboard,Electronics,3.0,7425.4,26/01/2024,Rawalpindi,COD
+1355,Ahmed Bilal,Mechanical Keyboard,Electronics,4.0,7584.52,08-31-2024,Karachi,
+1398,Faisal Aziz,Smart Watch,Electronics,2.0,12034.9,2024-05-23,Islamabad ,Bank Transfer
+1415,Fatima Noor,Smart Watch,Electronics,4.0,13180.41,2024-08-07,Islamabad ,EasyPaisa
+1062,Rabia Anwar,Mechanical Keyboard,Electronics,3.0,8670.05,2024-06-14,lahore,Bank Transfer
+1045,Junaid Akhtar,USB-C Hub,Accessories,3.0,,03/12/2024,Faisalabad,Credit Card
+1322,Hira Naveed,Study Desk,Furniture,2.0,22642.36,2024-07-12,Faisalabad,Cash on Delivery
+1510,Junaid Akhtar,Bluetooth Speaker,Electronics,5.0,4380.18,01-22-2024,Karachi,JazzCash
+1117,,Water Bottle,Lifestyle,1.0,871.85,09/06/2024,Faisalabad,EasyPaisa
+1073,,Gel Pens (Pack),Stationery,3.0,265.23,16/12/2024,Faisalabad,
+1466,Hira Naveed,Laptop Stand,Accessories,4.0,2492.36,01-15-2024,,JazzCash
+1359,Hira Naveed,Backpack,Lifestyle,3.0,3767.97,2024-08-26,Karachi,credit card
+1210,Zainab Hussain,Wireless Mouse,Electronics,1.0,1635.06,04-23-2024,multan,JazzCash
+1125,Usman Tariq,Laptop Stand,Accessories,1.0,2706.97,01/12/2024,multan,credit card
+1147,Hira Naveed,Power Bank,Electronics,,3746.71,10-23-2024,peshawar,
+1034,Usman Tariq,Smart Watch,Electronics,3.0,12303.89,2024-02-08,Lahore ,Credit Card
+1123,Omar Farooq,USB-C Hub,Accessories,5.0,3000.28,18/04/2024,Karachi,credit card
+1484,Ahmed Bilal,Laptop Stand,Accessories,5.0,2254.64,22/12/2024,KARACHI,COD
+1350,Junaid Akhtar,Mechanical Keyboard,Electronics,1.0,8079.35,10-13-2024,peshawar,credit card
+1280,Junaid Akhtar,Power Bank,Electronics,3.0,3999.31,2024-01-24,Karachi,Credit Card
+1248,Kashif Rehman,Study Desk,Furniture,5.0,20876.74,07/10/2024,,JazzCash
+1041,Hamza Sheikh,Laptop Stand,Accessories,1.0,2325.34,2024-09-09,peshawar,COD
+1310,Tariq Mehmood,Office Chair,Furniture,3.0,14955.91,08-12-2024,Faisalabad,
+1081,Fatima Noor,Backpack,Lifestyle,1.0,3441.74,2024-07-13,Lahore ,EasyPaisa
+1399,Sara Khan,Laptop Stand,Accessories,5.0,2290.79,08-14-2024,Rawalpindi,
+1183,Tariq Mehmood,Bluetooth Speaker,Electronics,5.0,4391.02,09-10-2024,lahore,Cash on Delivery
+1083,Usman Tariq,Gel Pens (Pack),Stationery,1.0,265.12,03/11/2024,peshawar,Bank Transfer
+1375,Ahmed Bilal,Water Bottle,Lifestyle,,868.02,2024-05-08,KARACHI,JazzCash
+1055,Junaid Akhtar,Yoga Mat,Lifestyle,1.0,1578.79,07/08/2024,Rawalpindi,
+1396,Kashif Rehman,Smart Watch,Electronics,0.0,11913.0,2024-03-15,peshawar,COD
+1274,Zainab Hussain,Notebook Set,Stationery,2.0,350.58,06-22-2024,,Credit Card
+1155,Usman Tariq,Laptop Stand,Accessories,0.0,2300.57,10-03-2024,Lahore ,Credit Card
+1368,Omar Farooq,Water Bottle,Lifestyle,5.0,912.04,10/06/2024,Islamabad ,Credit Card
+1152,Omar Farooq,Office Chair,Furniture,2.0,15581.02,05-27-2024,Rawalpindi,Credit Card
+1247,Junaid Akhtar,Gel Pens (Pack),Stationery,5.0,244.32,08-18-2024,Faisalabad,Cash on Delivery
+1339,Rabia Anwar,Backpack,Lifestyle,4.0,3807.14,10-27-2024,Karachi,COD
+1266,Faisal Aziz,Power Bank,Electronics,3.0,3714.47,2024-08-30,Islamabad ,JazzCash
+1464,Omar Farooq,Smart Watch,Electronics,2.0,11170.21,04-02-2024,,Bank Transfer
+1243,Zainab Hussain,Study Desk,Furniture,3.0,20142.7,2024-07-09,Lahore ,Credit Card
+1171,Tariq Mehmood,USB-C Hub,Accessories,1.0,3407.48,02-16-2024,multan,Credit Card
+1493,Faisal Aziz,Bluetooth Speaker,Electronics,1.0,4634.51,06-03-2024,Karachi,COD
+1306,Fatima Noor,Wireless Mouse,Electronics,4.0,1565.06,2024-07-28,Faisalabad,JazzCash
+1234,Hira Naveed,Office Chair,Furniture,3.0,15613.06,05-25-2024,multan,Bank Transfer
+1382,,Bluetooth Speaker,Electronics,2.0,4431.79,2024-02-23,Lahore ,COD
+1097,Hamza Sheikh,Notebook Set,Stationery,2.0,374.73,2024-02-24,Rawalpindi,credit card
+1426,Junaid Akhtar,Water Bottle,Lifestyle,2.0,835.89,11-07-2024,Rawalpindi,Credit Card
+1232,Junaid Akhtar,Desk Lamp,Furniture,1.0,1929.84,07/02/2024,Rawalpindi,Cash on Delivery
+1035,Rabia Anwar,Wireless Mouse,Electronics,3.0,1563.35,01/07/2024,Lahore ,Credit Card
+1253,Hamza Sheikh,Yoga Mat,Lifestyle,3.0,1486.86,02-01-2024,Faisalabad,JazzCash
+1188,Ayesha Malik,Study Desk,Furniture,3.0,20138.45,2024-05-08,Karachi,JazzCash
+1170,Ahmed Bilal,Mechanical Keyboard,Electronics,5.0,7369.05,18/08/2024,peshawar,COD
+1212,Nida Iqbal,Water Bottle,Lifestyle,2.0,891.9,06/11/2024,Rawalpindi,
+1053,Sara Khan,Office Chair,Furniture,1.0,,04-16-2024,Karachi,Cash on Delivery
+1173,Zainab Hussain,Power Bank,Electronics,5.0,3874.42,10/12/2024,multan,EasyPaisa
+1256,Mariam Yousaf,Mechanical Keyboard,Electronics,3.0,8649.0,2024-09-19,Islamabad ,Bank Transfer
+1410,Sana Javed,Smart Watch,Electronics,2.0,12963.32,2024-07-02,Islamabad ,COD
+1279,Kashif Rehman,Notebook Set,Stationery,3.0,363.0,10-05-2024,peshawar,Credit Card
+1025,Bilal Ahmed,Mechanical Keyboard,Electronics,3.0,8673.91,03-08-2024,Islamabad ,credit card
+1270,Nida Iqbal,Gel Pens (Pack),Stationery,5.0,239.25,23/03/2024,Karachi,Bank Transfer
+1111,Sana Javed,Desk Lamp,Furniture,3.0,1829.78,11-09-2024,Rawalpindi,Bank Transfer
+1340,Nida Iqbal,Office Chair,Furniture,1.0,16087.91,09-27-2024,peshawar,COD
+1439,,Smart Watch,Electronics,2.0,12725.2,10/01/2024,peshawar,
+1022,Junaid Akhtar,Power Bank,Electronics,5.0,3667.29,19/02/2024,Islamabad ,EasyPaisa
+1149,Rabia Anwar,Mechanical Keyboard,Electronics,5.0,8448.49,30/06/2024,Lahore ,
+1092,Ali Raza,Backpack,Lifestyle,,3308.39,25/06/2024,Islamabad ,Cash on Delivery
+1176,Amna Siddiqui,Smart Watch,Electronics,1.0,11743.78,2024-08-22,multan,credit card
+1366,Tariq Mehmood,Water Bottle,Lifestyle,4.0,887.44,2024-12-25,Lahore ,JazzCash
+1535,Ali Raza,Backpack,Lifestyle,5.0,3403.12,2024-05-12,Lahore ,EasyPaisa
+1293,Ahmed Bilal,Yoga Mat,Lifestyle,2.0,1466.25,19/03/2024,Islamabad ,COD
+1066,Fatima Noor,Bluetooth Speaker,Electronics,5.0,4730.81,04-26-2024,lahore,COD
+1417,Ayesha Malik,Study Desk,Furniture,3.0,22584.77,2024-10-21,peshawar,COD
+1494,Hamza Sheikh,Office Chair,Furniture,5.0,14273.14,11/01/2024,KARACHI,credit card
+1457,Tariq Mehmood,Yoga Mat,Lifestyle,,1561.72,09/06/2024,,Credit Card
+1336,Zainab Hussain,Water Bottle,Lifestyle,2.0,930.78,2024-10-17,Lahore ,
+1067,Omar Farooq,Yoga Mat,Lifestyle,2.0,1713.97,26/07/2024,Lahore ,credit card
+1065,Faisal Aziz,Study Desk,Furniture,4.0,20836.82,2024-06-02,Rawalpindi,Credit Card
+1432,Amna Siddiqui,Notebook Set,Stationery,2.0,343.76,2024-05-04,Islamabad ,Bank Transfer
+1156,Ayesha Malik,USB-C Hub,Accessories,5.0,3023.81,28/02/2024,KARACHI,Bank Transfer
+1119,Tariq Mehmood,Notebook Set,Stationery,2.0,315.39,24/02/2024,multan,Bank Transfer
+1479,Hamza Sheikh,Power Bank,Electronics,3.0,3848.53,10-30-2024,Islamabad ,Credit Card
+1442,Hira Naveed,Mechanical Keyboard,Electronics,4.0,7859.53,20/03/2024,lahore,Credit Card
+1313,,Smart Watch,Electronics,2.0,11096.51,02-28-2024,Karachi,credit card
+1275,Amna Siddiqui,Study Desk,Furniture,3.0,20497.89,01-22-2024,Lahore ,Cash on Delivery
+1020,,Office Chair,Furniture,1.0,15394.16,05-20-2024,lahore,credit card
+1353,Rabia Anwar,Bluetooth Speaker,Electronics,5.0,4839.98,09-29-2024,KARACHI,Cash on Delivery
+1317,Mariam Yousaf,Wireless Mouse,Electronics,3.0,1589.03,07/10/2024,multan,COD
+1418,Nida Iqbal,USB-C Hub,Accessories,4.0,3350.17,2024-11-04,Karachi,JazzCash
+1159,Sara Khan,Notebook Set,Stationery,4.0,319.04,08-24-2024,Faisalabad,Credit Card
+1508,Mariam Yousaf,Backpack,Lifestyle,2.0,3645.53,2024-12-25,Islamabad ,
+1449,Sana Javed,Desk Lamp,Furniture,3.0,1717.53,2024-05-08,KARACHI,JazzCash
+1019,Faisal Aziz,Yoga Mat,Lifestyle,4.0,1675.47,02-01-2024,Islamabad ,JazzCash
+1172,Junaid Akhtar,Water Bottle,Lifestyle,71.0,988.04,10-05-2024,Karachi,Bank Transfer
+1526,Ali Raza,Notebook Set,Stationery,3.0,355.14,12-29-2024,Rawalpindi,EasyPaisa
+1104,Zainab Hussain,Mechanical Keyboard,Electronics,0.0,7914.31,12-10-2024,lahore,JazzCash
+1473,Hamza Sheikh,Yoga Mat,Lifestyle,5.0,1501.5,08/05/2024,lahore,Cash on Delivery
+1471,Sana Javed,Laptop Stand,Accessories,2.0,2291.91,11-02-2024,Rawalpindi,EasyPaisa
+1329,Usman Tariq,Bluetooth Speaker,Electronics,1.0,4141.16,05-11-2024,multan,
+1344,Kashif Rehman,Study Desk,Furniture,2.0,24029.45,08-22-2024,Karachi,Credit Card
+1127,,Power Bank,Electronics,2.0,,2024-06-18,KARACHI,Cash on Delivery
+1450,Hira Naveed,Office Chair,Furniture,2.0,15554.05,22/12/2024,Islamabad ,Bank Transfer
+1295,Ahmed Bilal,Backpack,Lifestyle,3.0,3587.54,2024-12-04,Rawalpindi,Cash on Delivery
+1118,Hamza Sheikh,Water Bottle,Lifestyle,2.0,878.13,10-27-2024,KARACHI,EasyPaisa
+1319,Ali Raza,Wireless Mouse,Electronics,3.0,1436.01,09-14-2024,Rawalpindi,Bank Transfer
+1438,Tariq Mehmood,Bluetooth Speaker,Electronics,1.0,4278.86,2024-11-18,Karachi,credit card
+1332,Zainab Hussain,Backpack,Lifestyle,,3847.77,23/07/2024,Rawalpindi,COD
+1039,Sana Javed,Smart Watch,Electronics,0.0,12374.15,2024-12-25,multan,Bank Transfer
+1148,Hira Naveed,Yoga Mat,Lifestyle,5.0,1512.22,24/09/2024,Karachi,
+1011,Ali Raza,Smart Watch,Electronics,3.0,13179.68,28/09/2024,,JazzCash
+1525,Fatima Noor,Mechanical Keyboard,Electronics,5.0,8621.96,07/01/2024,peshawar,Bank Transfer
+1490,Junaid Akhtar,Laptop Stand,Accessories,2.0,2578.76,06/11/2024,Lahore ,COD
+1089,Faisal Aziz,Bluetooth Speaker,Electronics,4.0,,07/07/2024,KARACHI,Cash on Delivery
+1512,Junaid Akhtar,Yoga Mat,Lifestyle,2.0,1501.61,05-21-2024,peshawar,
+1028,Faisal Aziz,Wireless Mouse,Electronics,5.0,1500.72,2024-04-23,lahore,COD
+1042,Sana Javed,Wireless Mouse,Electronics,3.0,1499.55,2024-08-14,multan,EasyPaisa
+1506,Sara Khan,Gel Pens (Pack),Stationery,4.0,231.7,04/05/2024,multan,credit card
+1496,Mariam Yousaf,Power Bank,Electronics,1.0,3850.11,22/01/2024,Lahore ,COD
+1487,Hira Naveed,Wireless Mouse,Electronics,,1536.17,2024-08-14,peshawar,JazzCash
+1314,,Wireless Mouse,Electronics,0.0,1470.49,2024-12-17,Karachi,
+1333,Zainab Hussain,Desk Lamp,Furniture,1.0,1884.67,2024-06-19,lahore,credit card
+1503,,Study Desk,Furniture,1.0,20320.55,01-04-2024,,Cash on Delivery
+1289,Zainab Hussain,Desk Lamp,Furniture,1.0,1624.42,24/01/2024,peshawar,COD
+1278,Faisal Aziz,Office Chair,Furniture,1.0,13584.56,02-20-2024,peshawar,Bank Transfer
+1141,Amna Siddiqui,Notebook Set,Stationery,2.0,332.67,2024-09-01,KARACHI,COD
+1532,Nida Iqbal,Study Desk,Furniture,4.0,21223.18,05-03-2024,Lahore ,JazzCash
+1185,Rabia Anwar,Water Bottle,Lifestyle,1.0,839.48,2024-06-08,,Credit Card
+1163,Junaid Akhtar,Water Bottle,Lifestyle,2.0,960.09,10/12/2024,Karachi,Credit Card
+1477,Ayesha Malik,Bluetooth Speaker,Electronics,4.0,4348.14,02-18-2024,lahore,JazzCash
+1036,Ayesha Malik,Study Desk,Furniture,54.0,21882.02,2024-01-28,Rawalpindi,Cash on Delivery
+1455,Omar Farooq,Backpack,Lifestyle,-1.0,3670.95,06/06/2024,peshawar,credit card
+1040,Omar Farooq,Wireless Mouse,Electronics,4.0,1456.74,11/07/2024,Islamabad ,COD
+1334,Rabia Anwar,Smart Watch,Electronics,3.0,,05-19-2024,Faisalabad,credit card
+1305,Junaid Akhtar,Water Bottle,Lifestyle,5.0,918.93,2024-10-15,lahore,Cash on Delivery
+1503,,Study Desk,Furniture,1.0,20320.55,01-04-2024,,Cash on Delivery
+1225,Hira Naveed,Desk Lamp,Furniture,5.0,1700.37,2024-10-28,Rawalpindi,EasyPaisa
+1465,Sana Javed,Office Chair,Furniture,77.0,14260.9,01/10/2024,,credit card
+1430,Rabia Anwar,Backpack,Lifestyle,5.0,3696.09,20/06/2024,Rawalpindi,COD
+1325,Sana Javed,Desk Lamp,Furniture,5.0,1674.96,12/02/2024,KARACHI,JazzCash
+1001,Tariq Mehmood,Power Bank,Electronics,3.0,3649.63,09-23-2024,Rawalpindi,Cash on Delivery
+1521,Mariam Yousaf,USB-C Hub,Accessories,1.0,3439.45,28/05/2024,peshawar,COD
+1261,Hira Naveed,Wireless Mouse,Electronics,4.0,1610.41,2024-10-14,Lahore ,COD
+1539,Kashif Rehman,Power Bank,Electronics,2.0,3980.59,18/12/2024,,COD
+1474,Zainab Hussain,Notebook Set,Stationery,,354.3,2024-11-08,KARACHI,
+1146,Kashif Rehman,Backpack,Lifestyle,4.0,3726.35,06/05/2024,peshawar,Bank Transfer
+1099,Kashif Rehman,Backpack,Lifestyle,5.0,3170.0,05/12/2024,peshawar,
+1154,Kashif Rehman,Water Bottle,Lifestyle,2.0,873.28,01-22-2024,peshawar,COD
+1194,Mariam Yousaf,Yoga Mat,Lifestyle,3.0,1693.26,2024-06-18,Islamabad ,Credit Card
+1093,Faisal Aziz,Bluetooth Speaker,Electronics,1.0,4271.15,02/10/2024,lahore,COD
+1182,Sana Javed,Office Chair,Furniture,1.0,14290.05,2024-05-27,Rawalpindi,credit card
+1459,Hira Naveed,Notebook Set,Stationery,,360.03,07-14-2024,peshawar,COD
+1116,Nida Iqbal,Water Bottle,Lifestyle,5.0,960.61,09-09-2024,Faisalabad,Bank Transfer
+1323,Ahmed Bilal,Gel Pens (Pack),Stationery,3.0,253.19,06-04-2024,,JazzCash
+1320,Ayesha Malik,Office Chair,Furniture,4.0,14116.2,25/10/2024,KARACHI,
+1424,Hira Naveed,Backpack,Lifestyle,3.0,3609.59,2024-11-04,peshawar,Cash on Delivery
+1215,Ahmed Bilal,Study Desk,Furniture,2.0,21900.8,2024-05-07,Faisalabad,COD
+1208,Sara Khan,Backpack,Lifestyle,3.0,3686.87,08-01-2024,lahore,
+1311,Ali Raza,Study Desk,Furniture,2.0,21710.48,2024-01-28,peshawar,JazzCash
+1337,Hamza Sheikh,Laptop Stand,Accessories,4.0,2495.86,16/02/2024,peshawar,COD
+1328,Amna Siddiqui,Backpack,Lifestyle,5.0,3150.84,12-13-2024,Rawalpindi,COD
+1266,Faisal Aziz,Notebook Set,Stationery,0.0,374.38,2024-08-21,Karachi,credit card
+1043,Rabia Anwar,Laptop Stand,Accessories,4.0,2567.75,12-21-2024,Islamabad ,Bank Transfer
+1451,Sana Javed,Backpack,Lifestyle,-1.0,3435.68,2024-05-23,peshawar,JazzCash
+1221,Faisal Aziz,Wireless Mouse,Electronics,3.0,1414.77,2024-09-22,KARACHI,JazzCash
+1516,Sana Javed,Wireless Mouse,Electronics,5.0,1617.53,08-22-2024,,Bank Transfer
+1017,Amna Siddiqui,Mechanical Keyboard,Electronics,0.0,7268.49,04-15-2024,peshawar,COD
+1199,Mariam Yousaf,Office Chair,Furniture,2.0,15859.54,07-06-2024,Lahore ,EasyPaisa
+1373,Sara Khan,Water Bottle,Lifestyle,5.0,921.55,2024-07-13,multan,Credit Card
+1529,Kashif Rehman,Wireless Mouse,Electronics,5.0,1618.74,2024-08-20,Faisalabad,credit card
+1002,Ali Raza,Mechanical Keyboard,Electronics,2.0,7235.06,2024-09-15,KARACHI,credit card
+1010,Amna Siddiqui,Water Bottle,Lifestyle,4.0,872.96,24/03/2024,KARACHI,EasyPaisa
+1337,Ahmed Bilal,USB-C Hub,Accessories,3.0,2912.46,15/01/2024,lahore,Cash on Delivery
+1229,Ali Raza,USB-C Hub,Accessories,4.0,3123.65,2024-12-29,peshawar,
+1047,Sana Javed,Yoga Mat,Lifestyle,,1561.88,01-28-2024,lahore,JazzCash
+1145,Sara Khan,Backpack,Lifestyle,69.0,3630.25,26/12/2024,KARACHI,EasyPaisa
+1307,,Laptop Stand,Accessories,1.0,2554.17,06-05-2024,Faisalabad,COD
+1420,Usman Tariq,Backpack,Lifestyle,4.0,3192.67,10-29-2024,Islamabad ,COD
+1150,Amna Siddiqui,Desk Lamp,Furniture,4.0,1883.8,2024-06-29,Islamabad ,
+1295,Bilal Ahmed,Desk Lamp,Furniture,,1931.33,2024-02-29,Faisalabad,Credit Card
+1136,Amna Siddiqui,Mechanical Keyboard,Electronics,5.0,8410.72,08-12-2024,multan,Credit Card
+1282,Zainab Hussain,Smart Watch,Electronics,3.0,12586.54,10/01/2024,peshawar,credit card
+1386,Hamza Sheikh,Mechanical Keyboard,Electronics,1.0,,04/12/2024,,Credit Card
+1467,Hira Naveed,Desk Lamp,Furniture,1.0,1831.26,2024-05-04,Lahore ,JazzCash
